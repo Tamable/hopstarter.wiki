@@ -1,0 +1,36 @@
+## users
+
+* t.integer `id`, null: false
+* t.string `email`, null: false
+* t.string `name`, null: false
+* t.string `location`, null: false
+* t.string `website`
+* t.text `profile_description`
+* t.string `password_digest`, null: false
+* t.string `session_token`, null: false
+* add_index :users, :email, unique: true
+* add_index :users, :session_token, unique: true
+has_many :project_proposals
+has_many :supporting_projects
+has_many :followers (possibly omit)
+has_many :followees (possibly omit)
+
+## projects
+* t.integer `id`, null: false
+* t.string `title`, null: false
+* t.string `category`, null: false
+* t.integer `creator_id`, null: false
+* t.text `description`, null: false
+* t.integer `funding_goal`, null: false
+* t.integer `amount_pledged`
+* t.date `due_date`, null: false
+* add_index :projects, :creator_id
+* belongs_to :creator, foreign_key: :creator_id
+* has_many :backers
+
+## pledges
+* t.integer id, null: false
+* t.integer supporter_id, null: false
+* t.integer project_id, null: false
+belongs_to :supporter, foreign_key: :supporter_id
+belongs_to :project, foreign_key: :project_id
