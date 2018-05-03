@@ -1,8 +1,8 @@
-{
-  entities: {
-    projects: {
-      1: {
-        id: 1,
+{\n
+  entities: {\n
+    projects: {\n
+      1: {\n
+        id: 1,\n
         title: "Flamingo Sanctuary Cleanup",
         category: "habitat & conservation",
         creatorId: 34
