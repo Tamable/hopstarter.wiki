@@ -21,6 +21,7 @@ has_many :watching_projects
 * t.string `category`, null: false
 * t.integer `creator_id`, null: false
 * t.text `description`, null: false
+* t.string `image_url`
 * t.integer `funding_goal`, null: false
 * t.integer `amount_pledged`
 * t.date `due_date`, null: false
