@@ -10,7 +10,8 @@
         fundingGoal: 30000,   
         amountPledged: 10000,   
         dueDate: 31 July 2018,
-        imageUrl: "https://someimagewebsite.com/image/2837752364192"   
+        imageUrl: "https://someimagewebsite.com/image/2837752364192",    
+        supporterIds: [23, 49, 52, 76, 78, 81, 90, 93....]     
       },   
     },   
     SubCategories: {  _(merge into projects?)_
