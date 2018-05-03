@@ -9,10 +9,10 @@
 * t.string `password_digest`, null: false
 * t.string `session_token`, null: false
 * add_index :users, :email, unique: true
-* add_index :users, :session_token, unique: true
-has_many :project_proposals
-has_many :supporting_projects
-has_many :watching_projects        
+* add_index :users, :session_token, unique: true  
+has_many :project_proposals    
+has_many :supporting_projects 
+has_many :watching_projects          
 
 ## projects
 * t.integer `id`, null: false
@@ -25,17 +25,17 @@ has_many :watching_projects
 * t.integer `funding_goal`, null: false
 * t.integer `amount_pledged`
 * t.date `due_date`, null: false
-add_index :projects, :creator_id     
-belongs_to :creator, foreign_key: :creator_id  
-belongs_to :subcategory, foreign_key: :subcategory_id
-belongs_to :collection, foreign_key: :collection_id    
+add_index :projects, :creator_id      
+belongs_to :creator, foreign_key: :creator_id    
+belongs_to :subcategory, foreign_key: :subcategory_id    
+belongs_to :collection, foreign_key: :collection_id       
 has_many :backers      
-has_many :watchers       
+has_many :watchers        
 
 ## categories
 * t.integer id, null: false
 * t.string name, null: false
-has_many :subcategories   
+has_many :subcategories    
 
 ## Subcategories
 * t.integer id, null: false
