@@ -40,32 +40,32 @@ has_many :subcategories
 ## Subcategories
 * t.integer id, null: false
 * t.string name, null: false
-* t.integer parent_category_id, null: false
+* t.integer parent_category_id, null: false      
 belongs_to :category, foreign_key: parent_category_id       
 has_many :projects       
 
 ## collections
 * t.integer id, null: false
-* t.string name, null: false
+* t.string name, null: false      
 has_many :projects    
 
 ## pledges
 * t.integer id, null: false
 * t.integer supporter_id, null: false
-* t.integer project_id, null: false
+* t.integer project_id, null: false       
 belongs_to :supporter, foreign_key: :supporter_id     
 belongs_to :project, foreign_key: :project_id      
 
 ## bookmarks
 * t.integer id, null: false
 * t.integer watcher_id, null: false
-* t.integer project_id, null: false
+* t.integer project_id, null: false          
 belongs_to :watcher, foreign_key: :watcher_id     
 belongs_to :project, foreign_key: :project_id 
 
 ## comments
 * t.integer id, null: false
 * t.integer project_id, null: false
-* t.integer commenter_id, null: false
+* t.integer commenter_id, null: false        
 belongs_to :project, foreign_key: :project_id
 belongs_to :commenter, foreign_key: :commenter_id      
