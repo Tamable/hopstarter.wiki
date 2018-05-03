@@ -3,6 +3,7 @@
 * t.integer `id`, null: false
 * t.string `email`, null: false
 * t.string `name`, null: false
+* t.string `image_url`
 * t.string `location`, null: false
 * t.string `website`
 * t.text `profile_description`
