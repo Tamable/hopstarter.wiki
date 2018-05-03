@@ -1,17 +1,17 @@
-{\n
-  entities: {\n
-    projects: {\n
-      1: {\n
-        id: 1,\n
-        title: "Flamingo Sanctuary Cleanup",
-        category: "habitat & conservation",
-        creatorId: 34
-        description: "Please help our efforts to remove waste material from the..."
-        fundingGoal: 30000
-        amountPledged: 10000
-        dueDate: 31 July 2018
-      }
-    }
+{  
+  entities: {   
+    projects: {    
+      1: {   
+        id: 1,   
+        title: "Flamingo Sanctuary Cleanup",   
+        category: "habitat & conservation",    
+        creatorId: 34   
+        description: "Please help our efforts to remove waste material from the..."   
+        fundingGoal: 30000   
+        amountPledged: 10000   
+        dueDate: 31 July 2018   
+      }   
+    }   
     users: {
       1: {
         id: 1,
