@@ -24,7 +24,7 @@ has_many :watching_projects
 * t.string `image_url`
 * t.integer `funding_goal`, null: false
 * t.integer `amount_pledged`
-* t.date `due_date`, null: false
+* t.date `due_date`, null: false         
 add_index :projects, :creator_id      
 belongs_to :creator, foreign_key: :creator_id    
 belongs_to :subcategory, foreign_key: :subcategory_id    
