@@ -11,22 +11,22 @@
         amountPledged: 10000   
         dueDate: 31 July 2018   
       }   
-    }   
-    users: {
-      1: {
-        id: 1,
-        email: flamingolove@gmail.com
-        image_url: "https:someimagewebsite.com/image/2728391783491"
-      }
-    }
-  }
-  ui: {
-    loading: true/false
-  }
-  errors: {
-    login: ["Incorrect username/password combination"]
-  }
-  session: {
-    currentUserId: 87
-  }
-}
+    }     
+    users: {    
+      1: {      
+        id: 1,      
+        email: flamingolove@gmail.com      
+        image_url: "https:someimagewebsite.com/image/2728391783491"       
+      }        
+    }      
+  }      
+  ui: {     
+    loading: true/false       
+  }     
+  errors: {        
+    login: ["Incorrect username/password combination"]        
+  }        
+  session: {       
+    currentUserId: 87      
+  }      
+}      
