@@ -13,8 +13,7 @@
 * add_index :users, :session_token, unique: true
 has_many :project_proposals
 has_many :supporting_projects
-has_many :followers (possibly omit)
-has_many :followees (possibly omit)
+has_many :watching_projects        
 
 ## projects
 * t.integer `id`, null: false
@@ -25,13 +24,21 @@ has_many :followees (possibly omit)
 * t.integer `funding_goal`, null: false
 * t.integer `amount_pledged`
 * t.date `due_date`, null: false
-* add_index :projects, :creator_id
-* belongs_to :creator, foreign_key: :creator_id
-* has_many :backers
+add_index :projects, :creator_id     
+belongs_to :creator, foreign_key: :creator_id      
+has_many :backers      
+has_many :watchers       
 
 ## pledges
 * t.integer id, null: false
 * t.integer supporter_id, null: false
 * t.integer project_id, null: false
-belongs_to :supporter, foreign_key: :supporter_id
-belongs_to :project, foreign_key: :project_id
+belongs_to :supporter, foreign_key: :supporter_id     
+belongs_to :project, foreign_key: :project_id      
+
+## bookmarks
+* t.integer id, null: false
+* t.integer watcher_id, null: false
+* t.integer project_id, null: false
+belongs_to :watcher, foreign_key: :watcher_id     
+belongs_to :project, foreign_key: :project_id      
