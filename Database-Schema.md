@@ -35,14 +35,7 @@ has_many :watchers
 ## categories
 * t.integer id, null: false
 * t.string name, null: false        
-has_many :subcategories    
-
-## Subcategories
-* t.integer id, null: false
-* t.string name, null: false
-* t.integer parent_category_id, null: false      
-belongs_to :category, foreign_key: parent_category_id       
-has_many :projects       
+has_many :subcategories          
 
 ## collections
 * t.integer id, null: false
