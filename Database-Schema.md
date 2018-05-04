@@ -12,7 +12,8 @@
 * add_index :users, :session_token, unique: true  
 has_many :project_proposals    
 has_many :supporting_projects 
-has_many :watching_projects          
+has_many :watching_projects  
+has_many :comments              
 
 ## projects
 * t.integer `id`, null: false
@@ -27,16 +28,16 @@ has_many :watching_projects
 * t.date `due_date`, null: false         
 add_index :projects, :creator_id      
 belongs_to :creator, foreign_key: :creator_id    
-belongs_to :subcategory, foreign_key: :subcategory_id    
+belongs_to :category, foreign_key: :category_id    
 belongs_to :collection, foreign_key: :collection_id       
-has_many :backers      
-has_many :watchers        
+has_many :backers       
+has_many :watchers          
 
 ## categories
-* t.integer id, null: false
-* t.string name, null: false        
-* t.integer parent_category_id
-has_many :projects    
+* t.integer id, null: false   
+* t.string name, null: false         
+* t.integer parent_category_id     
+has_many :projects     
 
 ## collections
 * t.integer id, null: false
