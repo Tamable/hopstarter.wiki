@@ -2,19 +2,19 @@
 * /login
 * /signup
 * / (home page)
-* /profile/:userId (user `show`)
-* /profile/:userId/created (projects created by user)     
-* /profile/:userId/backing (projects backed by user)
-* /profile/:userId/starred (projects bookmarked by user)
+* /profile/:user_id (user `show`)
+* /profile/:user_id/created (projects created by user)     
+* /profile/:user_id/backing (projects backed by user)
+* /profile/:user_id/starred (projects bookmarked by user)
 * /projects/new (project `create`)
-* /projects/:projectId (project `show`)
-* /projects/:projectId/pledge/new (enter a pledge amount)
-* /projects/:projectId/pledge/payment (checkout)
-* /categories/:categoryId (category `show`)
+* /projects/:project_id (project `show`)
+* /projects/:project_id/pledge/new (enter a pledge amount)
+* /projects/:project_id/pledge/payment (checkout)
+* /categories/:category_id (category `show`)
 * /discover/advanced? (project `index`)        
-     category_id=#      
-     &location_id=#   
-     &sort=[magic/popularity/newest/end_date/most_funded/most_backed]     
+* *      category_id=#      
+* *      &location_id=#   
+* *      &sort=[magic/popularity/newest/end_date/most_funded/most_backed]     
     
 # Backend    
 ## users
