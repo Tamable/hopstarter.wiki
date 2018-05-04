@@ -19,10 +19,10 @@
 # Backend
 **users**
 * GET /api/users (show user profile)
-* POST /api/users (sign up)    
+* POST /api/users (sign up) 
 **session**    
 * POST /api/session (log in)
-* DELETE /api/session (log out)     
+* DELETE /api/session (log out)  
 **projects**   
 * GET /api/projects/:id (show the project detail)
 * POST /api/projects (create new project)
