@@ -17,7 +17,7 @@ has_many :watching_projects
 ## projects
 * t.integer `id`, null: false
 * t.string `title`, null: false
-* t.integer `subcategory_id`   
+* t.integer `category_id`   
 * t.integer `collection_id`, null: false    
 * t.integer `creator_id`, null: false 
 * t.text `description`, null: false
