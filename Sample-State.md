@@ -14,7 +14,7 @@
         supporterIds: [23, 49, 52, 76, 78, 81, 90, 93....]     
       },   
     },   
-    SubCategories: {  _(merge into projects?)_
+    Categories: {  _(merge into projects?)_
       1: {    
         id: 1,      
         name: "Wildlife Conservation",     
