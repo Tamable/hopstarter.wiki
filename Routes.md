@@ -12,9 +12,9 @@
 * /projects/:project_id/pledge/payment (checkout)
 * /categories/:category_id (category `show`)
 * /discover/advanced? (project `index`)        
-* *      category_id=#      
-* *      &location_id=#   
-* *      &sort=[magic/popularity/newest/end_date/most_funded/most_backed]     
+     * category_id=#      
+     * &location_id=#   
+     * &sort=[magic/popularity/newest/end_date/most_funded/most_backed]     
     
 # Backend    
 ## users
