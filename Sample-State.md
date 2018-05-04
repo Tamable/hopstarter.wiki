@@ -68,10 +68,13 @@
     },          
   },        
   ui: {     
-    loading: true/false       
-  },     
+    loading: true/false,    
+    sorting: ?,   
+    pagination: ?        
+  },      
   errors: {        
-    login: ["Incorrect username/password combination"]        
+    login: ["Incorrect username/password combination"],    
+            
   }        
   session: {       
     currentUserId: 87      
