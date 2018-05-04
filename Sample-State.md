@@ -31,8 +31,10 @@
         projects: []    
       },  
       4: {
-        id: 4,
-      }   
+        id: 4,      
+        name: "Forests",       
+        projects: []      
+      }    
     },  
     users: {    
       1: {      
