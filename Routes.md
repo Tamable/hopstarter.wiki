@@ -25,14 +25,14 @@
 * DELETE /api/session (log out)       
 ## projects
 * GET /api/projects/:id (show the project detail)     
-* POST /api/projects (create new project)    
+* POST /api/projects (create a new project)    
 * DELETE /api/projects/:id (delete the project)      
 ## categories
 * GET /api/categories/:id (show all projects under the category) 
 ## collections
 * GET /api/collections/:id (show all projects under the collection)
 ## pledges
-* POST /api/projects/:id/pledge (create pledge)  
+* POST /api/projects/:id/pledge (create a pledge)  
 * EDIT /api/projects/:id/pledge (edit the pledge)
 * DELETE /api/projects/:id/pledge (cancel the pledge)
 ## bookmark
