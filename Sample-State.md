@@ -6,17 +6,19 @@
         title: "Flamingo Sanctuary Cleanup",   
         categoryId: 1,    
         creatorId: 34,     
+        collectionIds: [1, 3],    
         description: "Please help our efforts to remove waste material from the...",   
         fundingGoal: 30000,   
         amountPledged: 10000,   
         dueDate: 31 July 2018,
         imageUrl: "https://someimagewebsite.com/image/2837752364192",    
         supporterIds: [23, 49, 52, 76, 78, 81, 90, 93,....],    
-        watchersIds: [8, 11, 17, 20, 45, 47, 62, ...]
+        watcherIds: [8, 11, 17, 20, 45, 47, 62, ...],     
+        commentIds: [42, 68, 71, ....],        
       },   
     },   
-    categories: { 
-      1: {    
+    categories: {    
+      1: {       
         id: 1,      
         name: "Art",     
         projects: [2, 5, 17, 31]       
@@ -51,15 +53,15 @@
         name: "Photography",    
         projects: [],   
       },  
-      8: {
-        id: 8,
-        name: "Publishing",
-        projects: [],
-      },    
-    },   
-    collections: {     
+      8: {     
+        id: 8,    
+        name: "Publishing",    
+        projects: [],   
+      },       
+    },      
+    collections: {      
       1: {   
-        id: 1,  
+        id: 1,   
         name: "Projects we love",     
         projects: []      
       },    
@@ -75,15 +77,15 @@
       },   
       4: {   
         id: 1,  
-        name: "Just launched",
-        projects: []
-      },
-      5: {   
-        id: 5,  
-        name: "Everything",
-        projects: []
-      }
-    }
+        name: "Just launched",   
+        projects: []   
+      },   
+      5: {     
+        id: 5,    
+        name: "Everything",    
+        projects: []    
+      }   
+    }   
     users: {    
       1: {      
         id: 1,      
@@ -93,7 +95,8 @@
         imageUrl: "https://someimagewebsite.com/image/2728391783491",           
         createdProjectIds: [8, 23, 56],     
         bookmarkedProjectIds: [5, 12, 83],          
-        supportingProjetIds: [30, 65, 91, 117]           
+        supportingProjetIds: [30, 65, 91, 117],           
+        commentIds: [2, 4, 38],     
       },         
     },          
   },        
@@ -103,8 +106,10 @@
     pagination: ?        
   },      
   errors: {        
-    login: ["Incorrect username/password combination"],    
-            
+    login: ["Incorrect username/password"],    
+    project_registration: ["Required field"],    
+    signup: ["Required field"],   
+
   }        
   session: {       
     currentUserId: 87      
