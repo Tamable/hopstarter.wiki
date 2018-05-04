@@ -1,0 +1,10 @@
+# Frontend
+* /login
+* /signup
+* /feed
+* /users/:userId
+* /projects/new
+* /projects/:projectId
+* /projects/:projectId/edit
+* /category/:categoryId
+# Backend
