@@ -36,6 +36,7 @@ has_many :watchers
 * t.integer id, null: false
 * t.string name, null: false        
 * t.integer parent_category_id
+has_many :projects    
 
 ## collections
 * t.integer id, null: false
