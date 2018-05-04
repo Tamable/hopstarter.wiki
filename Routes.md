@@ -16,7 +16,7 @@
      &location_id=#   
      &sort=[magic/popularity/newest/end_date/most_funded/most_backed]     
     
-# Backend
+# Backend     
 **users**     
 * GET /api/users (show user profile)
 * POST /api/users (sign up)    
