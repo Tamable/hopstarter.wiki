@@ -35,7 +35,7 @@ has_many :watchers
 ## categories
 * t.integer id, null: false
 * t.string name, null: false        
-has_many :subcategories          
+* t.integer parent_category_id
 
 ## collections
 * t.integer id, null: false
