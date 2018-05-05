@@ -25,6 +25,7 @@ has_many :comments
 * t.string `image_url`
 * t.integer `funding_goal`, null: false
 * t.integer `amount_pledged`
+* t.boolean `reward_offered`
 * t.date `due_date`, null: false         
 add_index :projects, :creator_id      
 belongs_to :creator, foreign_key: :creator_id    
@@ -36,45 +37,48 @@ has_many :rewards
          
 
 ## categories
-* t.integer id, null: false   
-* t.string name, null: false         
-* t.integer parent_category_id     
+* t.integer `id`, null: false   
+* t.string `name`, null: false         
+* t.integer `parent_category_id`     
 has_many :projects     
 
 ## collections
-* t.integer id, null: false
-* t.string name, null: false      
+* t.integer `id`, null: false
+* t.string `name`, null: false      
 has_many :projects    
 
 ## pledges
-* t.integer id, null: false
-* t.integer supporter_id, null: false
-* t.integer project_id, null: false   
-* t.integer reward_id   
+* t.integer `id`, null: false
+* t.integer `supporter_id`, null: false
+* t.integer `project_id`, null: false   
+* t.integer `reward_id`   
 belongs_to :supporter, foreign_key: :supporter_id        
 belongs_to :project, foreign_key: :project_id     
 has_one :reward_id (must be limited to one per supporter per project)      
 
 ## rewards
-* t.integer id, null: false
-* t.integer project_id, null: false
-* t.integer pledge_amount, null: false   
-* t.string title, null: false
-* t.text description, null: false
-* t.string item_name, null: false
-* t.boolean digital_item, default: false
-* t.string estimated_delivery_month
-* t.integer estimated_delivery_year
-* t.boolean limited_availability, default: false
-* t.integer backer_limit
-* t.string ship_to_countries (options include: worldwide, not applicable)
-* t.integer shipping_cost     
+* t.integer `id`, null: false
+* t.integer `project_id`, null: false
+* t.integer `pledge_amount`, null: false   
+* t.string `title`, null: false
+* t.text `description`, null: false
+* t.string `item_name`, null: false
+* t.boolean `digital_item`, default: false
+* t.string `estimated_delivery_month`
+* t.integer `estimated_delivery_year`
+* t.boolean `limited_availability`, default: false
+* t.integer `backer_limit`
+* t.string `ship_to_countries` (options include: worldwide, not applicable)
+* t.integer `shipping_cost`     
 belongs_to :projects      
 
+BONUS   
+***    
+    
 ## bookmarks
-* t.integer id, null: false
-* t.integer watcher_id, null: false
-* t.integer project_id, null: false          
+* t.integer `id`, null: false
+* t.integer `watcher_id`, null: false
+* t.integer `project_id`, null: false          
 belongs_to :watcher, foreign_key: :watcher_id     
 belongs_to :project, foreign_key: :project_id   
 
