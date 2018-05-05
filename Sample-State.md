@@ -23,8 +23,8 @@
         description: "Please help our efforts to remove waste material from the...",   
         fundingGoal: 30000,   
         amountPledged: 10000,   
-        rewardIds: [1, 2, 3, 4]
-        dueDate: 31 July 2018,
+        rewardIds: [1, 2, 3, 4]      
+        dueDate: 31 July 2018,       
         imageUrl: "https://someimagewebsite.com/image/2837752364192",    
         supporterIds: [23, 49, 52, 76, 78, 81, 90, 93,....],    
         watcherIds: [8, 11, 17, 20, 45, 47, 62, ...],     
@@ -142,7 +142,7 @@
     signup: ["Required field"],   
 
   }        
-  session: {       
-    currentUserId: 87      
+  **session**: {       
+    **currentUserId**: 87      
   }      
 }      
