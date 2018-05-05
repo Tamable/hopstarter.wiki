@@ -71,10 +71,9 @@ has_one :reward_id (must be limited to one per supporter per project)
 * t.string `ship_to_countries` (options include: worldwide, not applicable)
 * t.integer `shipping_cost`     
 belongs_to :projects      
-
-BONUS   
+         
+BONUS
 ***    
-    
 ## bookmarks
 * t.integer `id`, null: false
 * t.integer `watcher_id`, null: false
