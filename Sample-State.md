@@ -106,13 +106,13 @@
         supporterId: 25,     
         projectId: 5,     
         rewardId: 38,           
-      }, 
-      2: {
-        id: 2,
-        supporterId: 39,
-        projectId: 2,
-        rewardId: blank (pledged without a reward)       
-    },       
+      },    
+      2: {    
+        id: 2,   
+        supporterId: 39,    
+        projectId: 2,   
+        rewardId: blank (pledged without a reward)        
+    },        
     **rewards**: {     
       1: {      
         id: 1,      
