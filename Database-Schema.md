@@ -31,7 +31,9 @@ belongs_to :creator, foreign_key: :creator_id
 belongs_to :category, foreign_key: :category_id    
 belongs_to :collection, foreign_key: :collection_id       
 has_many :backers       
-has_many :watchers          
+has_many :watchers  
+has_many :rewards
+         
 
 ## categories
 * t.integer id, null: false   
@@ -47,20 +49,37 @@ has_many :projects
 ## pledges
 * t.integer id, null: false
 * t.integer supporter_id, null: false
-* t.integer project_id, null: false       
-belongs_to :supporter, foreign_key: :supporter_id     
-belongs_to :project, foreign_key: :project_id      
+* t.integer project_id, null: false   
+* t.integer reward_id   
+belongs_to :supporter, foreign_key: :supporter_id        
+belongs_to :project, foreign_key: :project_id     
+has_one :reward_id (must be limited to one per supporter per project)      
+
+## rewards
+* t.integer id, null: false
+* t.integer project_id, null: false
+* t.integer pledge_amount, null: false   
+* t.string title, null: false
+* t.text description, null: false
+* t.string item_name, null: false
+* t.boolean digital_item, default: false
+* t.string estimated_delivery_month
+* t.integer estimated_delivery_year
+* t.boolean limited_availability, default: false
+* t.integer backer_limit
+* t.string shipping_to, null: false     
+belongs_to :projects      
 
 ## bookmarks
 * t.integer id, null: false
 * t.integer watcher_id, null: false
 * t.integer project_id, null: false          
 belongs_to :watcher, foreign_key: :watcher_id     
-belongs_to :project, foreign_key: :project_id 
+belongs_to :project, foreign_key: :project_id   
 
 ## comments
 * t.integer id, null: false
 * t.integer project_id, null: false
 * t.integer commenter_id, null: false        
-belongs_to :project, foreign_key: :project_id
-belongs_to :commenter, foreign_key: :commenter_id      
+belongs_to :project, foreign_key: :project_id    
+belongs_to :commenter, foreign_key: :commenter_id       
