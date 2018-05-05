@@ -83,8 +83,8 @@ belongs_to :watcher, foreign_key: :watcher_id
 belongs_to :project, foreign_key: :project_id   
 
 ## comments
-* t.integer id, null: false
-* t.integer project_id, null: false
-* t.integer commenter_id, null: false        
+* t.integer `id`, null: false
+* t.integer `project_id`, null: false
+* t.integer `commenter_id`, null: false        
 belongs_to :project, foreign_key: :project_id    
 belongs_to :commenter, foreign_key: :commenter_id       
