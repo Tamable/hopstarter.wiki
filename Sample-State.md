@@ -1,6 +1,19 @@
 {  
-  entities: {   
-    projects: {    
+  **entities**: {  
+    **users**: {    
+      1: {      
+        id: 1,      
+        email: flamingolove@gmail.com,     
+        location: Manhattan, NY (need to research how to make a location dropdown)     
+        website: "www.flamingolove.io",   
+        imageUrl: "https://someimagewebsite.com/image/2728391783491",           
+        createdProjectIds: [8, 23, 56],     
+        bookmarkedProjectIds: [5, 12, 83],          
+        supportingProjetIds: [30, 65, 91, 117],           
+        commentIds: [2, 4, 38],     
+      },         
+    },           
+    **projects**: {    
       1: {   
         id: 1,   
         title: "Flamingo Sanctuary Cleanup",   
@@ -10,6 +23,7 @@
         description: "Please help our efforts to remove waste material from the...",   
         fundingGoal: 30000,   
         amountPledged: 10000,   
+        rewardIds: [1, 2, 3, 4]
         dueDate: 31 July 2018,
         imageUrl: "https://someimagewebsite.com/image/2837752364192",    
         supporterIds: [23, 49, 52, 76, 78, 81, 90, 93,....],    
@@ -17,7 +31,7 @@
         commentIds: [42, 68, 71, ....],        
       },   
     },   
-    categories: {    
+    **categories**: {    
       1: {       
         id: 1,      
         name: "Art",     
@@ -58,8 +72,8 @@
         name: "Publishing",    
         projects: [],   
       },       
-    },      
-    collections: {      
+    },         
+    **collections**: {      
       1: {   
         id: 1,   
         name: "Projects we love",     
@@ -86,28 +100,45 @@
         projects: []    
       }   
     }   
-    users: {    
+    **pledges**: {    
       1: {      
         id: 1,      
-        email: flamingolove@gmail.com,     
-        locationId: 5,     
-        website: "www.flamingolove.io",   
-        imageUrl: "https://someimagewebsite.com/image/2728391783491",           
-        createdProjectIds: [8, 23, 56],     
-        bookmarkedProjectIds: [5, 12, 83],          
-        supportingProjetIds: [30, 65, 91, 117],           
-        commentIds: [2, 4, 38],     
+        supporterId: 25,     
+        projectId: 5,     
+        rewardId: 38,           
+      }, 
+      2: {
+        id: 2,
+        supporterId: 39,
+        projectId: 2,
+        rewardId: blank (pledged without a reward)       
+    },       
+    **rewards**: {     
+      1: {      
+        id: 1,      
+        projectId: 25,     
+        pledgeAmount: 25,     
+        title: "A personal thank you card",   
+        description: "Oversized postcard with a personalized thank you message. Printed on lovely silk paper.",           
+        item: "A5 postcard",
+        digital: false,     
+        deliveryMonth: "May",          
+        deliveryYear: 2018,           
+        limitedAvailability: true,
+        backerLimit: 100,
+        shipTo: "worldwide",
+        shippingCost: 0     
       },         
-    },          
+    },       
   },        
-  ui: {     
+  **ui**: {     
     loading: true/false,    
     sorting: ?,   
     pagination: ?        
   },      
-  errors: {        
+  **errors**: {        
     login: ["Incorrect username/password"],    
-    project_registration: ["Required field"],    
+    projectRegistration: ["Required field"],    
     signup: ["Required field"],   
 
   }        
