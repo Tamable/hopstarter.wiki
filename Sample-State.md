@@ -124,10 +124,10 @@
         digital: false,     
         deliveryMonth: "May",          
         deliveryYear: 2018,           
-        limitedAvailability: true,
-        backerLimit: 100,
-        shipTo: "worldwide",
-        shippingCost: 0     
+        limitedAvailability: true,   
+        backerLimit: 100,      
+        shipTo: "worldwide",        
+        shippingCost: 0      
       },         
     },       
   },        
