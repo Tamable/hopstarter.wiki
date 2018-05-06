@@ -122,7 +122,7 @@
          description: "Oversized postcard with a personalized thank you message. Printed on lovely silk paper.",            
          item: "A5 postcard", 
          digital: false,      
-         EstimatedDelivery: "May 2018",           
+         estimatedDelivery: "May 2018",           
          limitedAvailability: true,    
          backerLimit: 100,       
          shipTo: "worldwide",         
