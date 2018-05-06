@@ -37,6 +37,7 @@
 * signupFormContainer + sessionForm
    * /signup
 
-### [Wire Frame](http://framebox.org/AFTiv)
 
-http://framebox.org/AFUsG
+**[Main page](http://framebox.org/AFTiv)**
+
+**[Session form](http://framebox.org/AFUsG)**
