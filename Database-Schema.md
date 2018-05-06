@@ -64,8 +64,7 @@ has_one :reward_id (must be limited to one per supporter per project)
 * t.text `description`, null: false
 * t.string `item_name`, null: false
 * t.boolean `digital_item`, default: false
-* t.string `estimated_delivery_month`
-* t.integer `estimated_delivery_year`
+* t.date `estimated_delivery`
 * t.boolean `limited_availability`, default: false
 * t.integer `backer_limit`
 * t.string `ship_to_countries` (options include: worldwide, not applicable)
