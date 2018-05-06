@@ -47,3 +47,5 @@
 
 **[Project edit form (main)](http://framebox.org/AFUTb)**
 
+**[Project edit form (basics)](http://framebox.org/AFUTk)**
+
