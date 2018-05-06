@@ -19,7 +19,7 @@ has_many :comments
 * t.integer `id`, null: false
 * t.string `title`, null: false
 * t.integer `category_id`   
-* t.integer `collection_id`, null: false    
+* t.integer `collection_id`    
 * t.integer `creator_id`, null: false 
 * t.text `description`, null: false
 * t.string `image_url`
