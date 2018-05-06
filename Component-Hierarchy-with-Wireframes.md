@@ -1,17 +1,40 @@
 ## Functional component hierarchy
-* General
+* Root
   * App
     * NavBar
     * MainPage
     * Footer
 
 ## Nav bar
-* SessionButtonsContainer + SessionButtons
+* sessionButtonsContainer + sessionButtons
+* searchIndexContainer + searchIndex 
+
+## Project index
+* projectIndexContainer + projectIndex + projectIndexItem
+   * /#/
+* rewardContainer + projectShow
+   * /#/projects/:id
+* categoryIndexContainer + projectIndex
+   * /#/categories/:id
+* collectionIndexContainer + projectIndex
+   * /#/discover/...&...
+
+## Project submission
+* projectFormContainer + projectForm
+   * /#/projects/new and /#/projects/:id/edit
+* rewardFormContainer + rewardForm
+   */#/projects/:id/rewards/ and /#/projects/:id/edit
+
+## Project detail
+* projectShowContainer + projectShow
+   * /#/projects/:id
+* pledgeFormContainer + pledgeForm
+   */#/projects/:id/pledge/   
 
 ## Session
-* SessionFormContainer + SessionForm
-
-## Projects
-* ProjectSearchIndexContainer + ProjectSearchIndex
+* loginFormContainer + sessionForm
+   * /login
+* signupFormContainer + sessionForm
+   * /signup
 
 ### [Wire Frame](http://framebox.org/AFTiv)
