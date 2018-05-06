@@ -33,7 +33,6 @@
 * DELETE /api/projects/:id (delete the project)    
      * project_params :category, :title, :blurb, :image, :end_date, :funding_goal
 ## rewards
-* GET /api/projects/:id/rewards (show all reward offers for the project)
 * POST /api/projects/:id/rewards (add a reward to the project)
 * PATCH /api/projects/:id/rewards/:id (edit the reward details - not editable after launch)
 * DELETE /api/projects/:id/rewards/:id (delete the reward - not editable after launch)
@@ -43,9 +42,9 @@
 * GET /api/collections/:id (show all projects under the collection)
 ## pledges
 * POST /api/projects/:id/pledge (create a pledge)  
-* EDIT /api/projects/:id/pledge (edit the pledge)
-* DELETE /api/projects/:id/pledge (cancel the pledge)    
-     * pledge_params :amount
+* PATCH /api/projects/:id/pledge/:id (edit the pledge)
+* DELETE /api/projects/:id/pledge/:id (cancel the pledge)    
+     * pledge_params :reward, :amount
 
 ***
 
