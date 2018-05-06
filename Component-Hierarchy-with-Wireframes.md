@@ -23,13 +23,13 @@
 * projectFormContainer + projectForm
    * /#/projects/new and /#/projects/:id/edit
 * rewardFormContainer + rewardForm
-   */#/projects/:id/rewards/ and /#/projects/:id/edit
+   * /#/projects/:id/rewards/ and /#/projects/:id/edit
 
 ## Project detail
 * projectShowContainer + projectShow
    * /#/projects/:id
 * pledgeFormContainer + pledgeForm
-   */#/projects/:id/pledge/   
+   * /#/projects/:id/pledge/   
 
 ## Session
 * loginFormContainer + sessionForm
