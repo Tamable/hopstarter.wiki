@@ -12,10 +12,7 @@
 * /projects/:project_id/pledge/edit (edit a pledge amount)
 * /projects/:project_id/pledge/cancel (cancel a pledge)
 * /categories/:category_id (category `show`)
-* /discover/advanced? (project `index`)        
-     * category_id=#      
-     * &location_id=#   
-     * &sort=[magic/popularity/newest/end_date/most_funded/most_backed]     
+* /discover (project `index`)  
     
 # Backend    
 ## users
