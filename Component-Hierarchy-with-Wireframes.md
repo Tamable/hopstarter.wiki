@@ -16,8 +16,8 @@
    * /#/projects/:id
 * categoryIndexContainer + projectIndex
    * /#/categories/:id
-* collectionIndexContainer + projectIndex
-   * /#/discover/...&...
+* collectionIndexContainer + projectIndex 
+   * /#/discover/...&... 
 
 ## Project submission
 * projectFormContainer + projectForm
