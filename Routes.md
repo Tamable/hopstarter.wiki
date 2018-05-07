@@ -26,17 +26,15 @@
 ## projects
 * GET /api/projects/:id (show the project details)     
 * POST /api/projects (create a new project)
-* PATCH /api/projects/:id (update the project - after launch, only :blurb, :image are editable)   
+* PATCH /api/projects/:id (update the project)   
 * DELETE /api/projects/:id (delete the project)    
      * project_params :category, :title, :blurb, :image, :end_date, :funding_goal
 ## rewards
 * POST /api/projects/:id/rewards (add a reward to the project)
-* PATCH /api/projects/:id/rewards/:id (edit the reward details - not editable after launch)
-* DELETE /api/projects/:id/rewards/:id (delete the reward - not editable after launch)
+* PATCH /api/projects/:id/rewards/:id (edit the reward details)
+* DELETE /api/projects/:id/rewards/:id (delete the reward)
 ## categories
 * GET /api/categories/:id (show all projects under the category)  
-## collections
-* GET /api/collections/:id (show all projects under the collection)
 ## pledges
 * POST /api/projects/:id/pledge (create a pledge)  
 * PATCH /api/projects/:id/pledge/:id (edit the pledge)
