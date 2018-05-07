@@ -4,7 +4,7 @@
       1: {      
          id: 1,      
          email: flamingolove@gmail.com,      
-         location: Manhattan, NY (need to research how to make a location dropdown)      
+         location: Manhattan, NY (drop down - start with NY boroughs only)      
          website: "www.flamingolove.io",    
          imageUrl: "https://someimagewebsite.com/image/2728391783491",            
          createdProjectIds: [8, 23, 56],      
@@ -19,16 +19,13 @@
          title: "Flamingo Sanctuary Cleanup",    
          categoryId: 1,     
          creatorId: 34,      
-         collectionIds: [1, 3],     
          description: "Please help our efforts to remove waste material from the...",    
          fundingGoal: 30000,    
          amountPledged: 10000,    
          rewardIds: [1, 2, 3, 4]       
          dueDate: 31 July 2018,        
          imageUrl: "https://someimagewebsite.com/image/2837752364192",     
-         supporterIds: [23, 49, 52, 76, 78, 81, 90, 93,....],     
-         watcherIds: [8, 11, 17, 20, 45, 47, 62, ...],      
-         commentIds: [42, 68, 71, ....],         
+         supporterIds: [23, 49, 52, 76, 78, 81, 90, 93,....]           
        },    
      },    
      **categories**: {     
@@ -124,16 +121,14 @@
          digital: false,      
          estimatedDelivery: "May 2018",           
          limitedAvailability: true,    
-         backerLimit: 100,       
-         shipTo: "worldwide",         
-         shippingCost: 0       
+         backerLimit: 100,             
        },          
      },        
    },         
    **ui**: {      
      loading: true/false,     
-     sorting: ?,    
-     pagination: ?         
+     sorting: magic(random), nearly funded, just launched, ending soon    
+     pagination: 10 projects per page            
    },       
    **errors**: {         
      login: ["Incorrect username/password"],     
