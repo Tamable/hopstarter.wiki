@@ -47,6 +47,8 @@
 
 **[Project create form (rewards)](http://framebox.org/AFUyc)**
 
+**[Project index](http://framebox.org/AFvAe)**
+
 **[Project show](http://framebox.org/AFUYV)**
 
 **[Pledge create form](http://framebox.org/AFvag)**      
