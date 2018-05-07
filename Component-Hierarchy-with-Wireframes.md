@@ -50,3 +50,5 @@
 **[Project edit form (basics)](http://framebox.org/AFUTk)**
 
 **[Project edit form (rewards)](http://framebox.org/AFUyc)**
+
+**[Project show page](http://framebox.org/AFUYV)**
