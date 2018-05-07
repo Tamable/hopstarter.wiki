@@ -45,7 +45,8 @@
 
 **[Project form](http://framebox.org/AFUtl)**
 
-**[Project edit form (main)](http://framebox.org/AFUTb)**
+**[User profile show](http://framebox.org/AFUTb)**
 
 **[Project edit form (basics)](http://framebox.org/AFUTk)**
 
+**[Project edit form (rewards)](http://framebox.org/AFUyc)**
