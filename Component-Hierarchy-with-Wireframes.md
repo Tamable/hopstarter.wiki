@@ -41,12 +41,14 @@
 
 **[Session form](http://framebox.org/AFUsG)**
 
-**[Project form](http://framebox.org/AFUtl)**
-
 **[User profile show](http://framebox.org/AFUTb)**
 
-**[Project edit form (basics)](http://framebox.org/AFUTk)**
+**[Project create form (basics)](http://framebox.org/AFUTk)**
 
-**[Project edit form (rewards)](http://framebox.org/AFUyc)**
+**[Project create form (rewards)](http://framebox.org/AFUyc)**
 
-**[Project show page](http://framebox.org/AFUYV)**
+**[Project show](http://framebox.org/AFUYV)**
+
+**[Pledge create form](http://framebox.org/AFvag)**      
+
+(bonus) [Project create form (overview)](http://framebox.org/AFUtl) 
