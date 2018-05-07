@@ -67,8 +67,6 @@ has_one :reward_id (must be limited to one per supporter per project)
 * t.date `estimated_delivery`
 * t.boolean `limited_availability`, default: false
 * t.integer `backer_limit`
-* t.string `ship_to_countries` (options include: worldwide, not applicable)
-* t.integer `shipping_cost`     
 belongs_to :projects      
          
 ***    
