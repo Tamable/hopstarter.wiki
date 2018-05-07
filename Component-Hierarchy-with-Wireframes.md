@@ -9,25 +9,25 @@
 * sessionButtonsContainer + sessionButtons
 * searchIndexContainer + searchIndex 
 
-## Project index
-* projectIndexContainer + projectIndex + projectIndexItem
+## Projects
+* ProjectIndexContainer + ProjectIndex (projectIndexItem)
    * /#/
-* rewardContainer + projectShow
-   * /#/projects/:id
-* categoryIndexContainer + projectIndex
-   * /#/categories/:id 
-
-## Project submission
-* projectCreateFormContainer / projectEditFormContainer + projectForm
-   * /#/projects/new and /#/projects/:id/edit
-* rewardCreateFormContainer / rewardEditFormContainer + rewardForm
-   * /#/projects/:id/rewards/ and /#/projects/:id/edit
-
-## Project detail
-* projectShowContainer + projectShow
-   * /#/projects/:id
-* pledgeCreateFormContainer / pledgeEditFormContainer + pledgeForm
+* ProjectShowContainer + ProjectShow
+   * /#/projects/:id 
+* ProjectCreateFormContainer + ProjectForm
+   * /#/projects/new    
+* ProjectEditFormContainer + ProjectEditForm (renders projectForm)
+   * /#/projects/:id/edit
+* RewardCreateFormContainer + RewardForm
+   * /#/projects/:id/rewards/new
+* RewardEditFormContainer + RewardEditForm (renders rewardForm)
+   * /#/projects/:id/rewards/:id/edit 
+* PledgeCreateFormContainer / pledgeEditFormContainer + pledgeForm
    * /#/projects/:id/pledge/   
+
+## User
+* UserProfileContainer / UserProfile
+   * /#/profile/:id
 
 ## Session
 * loginFormContainer + sessionForm
