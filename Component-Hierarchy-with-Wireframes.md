@@ -15,20 +15,18 @@
 * rewardContainer + projectShow
    * /#/projects/:id
 * categoryIndexContainer + projectIndex
-   * /#/categories/:id
-* collectionIndexContainer + projectIndex 
-   * /#/discover/...&... 
+   * /#/categories/:id 
 
 ## Project submission
-* projectFormContainer + projectForm
+* projectCreateFormContainer / projectEditFormContainer + projectForm
    * /#/projects/new and /#/projects/:id/edit
-* rewardFormContainer + rewardForm
+* rewardCreateFormContainer / rewardEditFormContainer + rewardForm
    * /#/projects/:id/rewards/ and /#/projects/:id/edit
 
 ## Project detail
 * projectShowContainer + projectShow
    * /#/projects/:id
-* pledgeFormContainer + pledgeForm
+* pledgeCreateFormContainer / pledgeEditFormContainer + pledgeForm
    * /#/projects/:id/pledge/   
 
 ## Session
