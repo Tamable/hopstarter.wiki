@@ -11,8 +11,8 @@
 * add_index :users, :email, unique: true
 * add_index :users, :session_token, unique: true  
 has_many :project_proposals    
-has_many :supporting_projects 
-has_many :watching_projects  
+has_many :supporting_projects         
+has_many :watching_projects   
 has_many :comments              
 
 ## projects
