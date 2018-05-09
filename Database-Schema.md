@@ -52,9 +52,9 @@ has_many :projects
 * t.integer `supporter_id`, null: false
 * t.integer `project_id`, null: false   
 * t.integer `reward_id`   
+add_index :pledges, :supporter_id, unique: true
 belongs_to :supporter, foreign_key: :supporter_id        
 belongs_to :project, foreign_key: :project_id     
-has_one :reward_id (must be limited to one per supporter per project)      
 
 ## rewards
 * t.integer `id`, null: false
