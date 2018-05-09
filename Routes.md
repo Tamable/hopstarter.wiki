@@ -36,10 +36,10 @@
 ## categories
 * GET /api/categories/:id (show all projects under the category)  
 ## pledges
-* POST /api/projects/:id/pledge (create a pledge)  
-* PATCH /api/projects/:id/pledge/:id (edit the pledge)
-* DELETE /api/projects/:id/pledge/:id (cancel the pledge)    
-     * pledge_params :reward, :amount
+* POST /api/pledge (create a pledge)  
+* PATCH /api/pledge/:id (edit the pledge)
+* DELETE /api/pledge/:id (cancel the pledge)    
+     * pledge_params :reward_id, :amount, :project_id   
 
 ***
 
