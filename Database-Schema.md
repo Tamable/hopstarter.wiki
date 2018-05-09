@@ -48,7 +48,8 @@ has_many :projects
 has_many :projects    
 
 ## pledges
-* t.integer `id`, null: false
+* t.integer `id`, null: false   
+* t.integer `amount`, null: false
 * t.integer `supporter_id`, null: false
 * t.integer `project_id`, null: false   
 * t.integer `reward_id`   
